@@ -1,8 +1,11 @@
-＃描述：获取Haobtc行情＃
-＃示例：＃
-request：get http://www.haobtc.com/api/exchange/v1/ticker
-respone: {"date": 1458549679, "ticker": {"sell": 3003.5, "buy": 3003.0, "last": 3004.0, "vol": 604.0888, "high": 3005.0, "low": 3002.0}}
-#返回值说明＃
+##描述：##
+获取Haobtc行情
+##示例：##
+request：
+get http://www.haobtc.com/api/exchange/v1/ticker
+respone: 
+{"date": 1458549679, "ticker": {"sell": 3003.5, "buy": 3003.0, "last": 3004.0, "vol": 604.0888, "high": 3005.0, "low": 3002.0}}
+##返回值说明##
 date: 返回数据时服务器时间
 buy: 买一价
 high: 最高价
