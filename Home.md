@@ -16,3 +16,5 @@ HaoBTC为用户提供了一个简单的而又强大的API，旨在帮助用户�
 
 深度 [Depth](https://github.com/haobtc/API_Docs/wiki/Depth)
 
+下单交易 [Trade](https://github.com/haobtc/API_Docs/wiki/Trade)
+
