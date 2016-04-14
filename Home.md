@@ -20,5 +20,6 @@ HaoBTC为用户提供了一个简单的而又强大的API，旨在帮助用户�
 
 获取订单信息 [order_info](https://github.com/haobtc/API_Docs/wiki/order_info)
 
-
+### sample code###
+[python](https://github.com/haobtc/API_Docs/blob/master/sample.py)
 
