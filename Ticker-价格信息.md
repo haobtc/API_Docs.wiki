@@ -4,9 +4,9 @@
 ##示例：##
 ```
 request：
-get http://www.haobtc.com/api/exchange/v1/ticker
+GET http://www.haobtc.com/api/exchange/v1/ticker
 
-respone: 
+response: 
 {
   "date": 1458549679,
   "ticker": {
