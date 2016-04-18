@@ -4,10 +4,20 @@
 ##示例：##
 ```
 request：
-post http://haobtc.com/api/exchange/v1/order_info
+POST http://haobtc.com/api/exchange/v1/order_info
 
 respones:
-{"status": "CANCELED", "amount": 0.1, "create_date": "2016-03-21T10:06:06.904Z", "avg_price": 0.0, "order_id": 57182, "price": 3000.0, "deal_size": 0.0, "type": "LIMIT", "side": "BUY"}
+{
+  "status": "CANCELED",
+  "amount": 0.1,
+  "create_date": "2016-03-21T10:06:06.904Z",
+  "avg_price": 0,
+  "order_id": 57182,
+  "price": 3000,
+  "deal_size": 0,
+  "type": "LIMIT",
+  "side": "BUY"
+}
 ```
 
 ##返回值说明##
