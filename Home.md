@@ -6,13 +6,15 @@ HaoBTC提供了简单的而又强大的API，帮助用户快速高效的将交�
 
 安全认证 [认证过程](https://github.com/haobtc/API_Docs/wiki/%E5%AE%89%E5%85%A8%E8%AE%A4%E8%AF%81)
 
-行情 [ticker](https://github.com/haobtc/API_Docs/wiki/Ticker)
+行情 [ticker](https://github.com/haobtc/API_Docs/wiki/Ticker-%E4%BB%B7%E6%A0%BC%E4%BF%A1%E6%81%AF)
 
-深度 [depth](https://github.com/haobtc/API_Docs/wiki/Depth)
+深度 [depth](https://github.com/haobtc/API_Docs/wiki/Depth-%E6%B7%B1%E5%BA%A6%E8%8E%B7%E5%8F%96)
 
-下单交易 [trade](https://github.com/haobtc/API_Docs/wiki/Trade)
+下单交易 [trade](https://github.com/haobtc/API_Docs/wiki/Trade-%E4%BA%A4%E6%98%93)
 
-获取订单信息 [order_info](https://github.com/haobtc/API_Docs/wiki/order_info)
+交易订单查询 [order_info](https://github.com/haobtc/API_Docs/wiki/Order-Info-%E4%BA%A4%E6%98%93%E8%AE%A2%E5%8D%95%E6%9F%A5%E8%AF%A2)
+
+获取所有订单信息 [orders_info](https://github.com/haobtc/API_Docs/wiki/Orders-Info-%E6%89%80%E6%9C%89%E5%A7%94%E6%89%98%E8%AE%A2%E5%8D%95)
 
 ### sample code###
 [python](https://github.com/haobtc/API_Docs/blob/master/sample.py)
