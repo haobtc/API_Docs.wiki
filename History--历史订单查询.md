@@ -2,12 +2,13 @@
 历史成交订单信息
 
 ##示例：##
+```
 request：
 post http://www.haobtc.com/api/exchange/v1/history_info
 
 respones:
 [{"status": "CLOSE", "price": "3002.00", "total_cny": 30.02, "unit": "CNY", "order_size": "0.0100", "size": "0.0100", "fee": "0.03", "deal_price": "3002.00", "created_at": "2016-04-13 17:12:39", "role": "maker", "order_price": "3002.00", "type": "LIMIT", "side": "BUY",'order_id':3211}]
-
+```
 ##返回值说明##
 status: 'PENDING', 'SUBMIT', 'OPEN', 'CLOSE', 'CANCELED'
 
