@@ -4,7 +4,7 @@ HaoBTC提供了简单的而又强大的API，帮助用户快速高效的将交�
 
 ###API 详情###
 
-安全认证 [认证过程](https://github.com/haobtc/API_Docs/wiki/%E5%AE%89%E5%85%A8%E8%AE%A4%E8%AF%81)
+安全认证 [auth](https://github.com/haobtc/API_Docs/wiki/%E5%AE%89%E5%85%A8%E8%AE%A4%E8%AF%81)
 
 账户信息 [account info](https://github.com/haobtc/API_Docs/wiki/AccountInfo-%E8%B4%A6%E6%88%B7%E4%BF%A1%E6%81%AF)
 
