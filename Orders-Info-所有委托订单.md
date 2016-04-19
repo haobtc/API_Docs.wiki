@@ -7,7 +7,7 @@ request：
 post http://www.haobtc.com/api/exchange/v1/orders_info
 
 responses:
-
+{
   "status": "CANCELED",
   "amount": 0.1,
   "create_date": "2016-03-21T10:06:06.904Z",
