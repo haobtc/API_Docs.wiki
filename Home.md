@@ -8,6 +8,8 @@ HaoBTC提供了简单的而又强大的API，帮助用户快速高效的将交�
 
 账户信息 [account info](https://github.com/haobtc/API_Docs/wiki/AccountInfo-%E8%B4%A6%E6%88%B7%E4%BF%A1%E6%81%AF)
 
+取消订单 [cancel order](https://github.com/haobtc/API_Docs/wiki/CancelOrder-%E5%8F%96%E6%B6%88%E8%AE%A2%E5%8D%95)
+
 行情 [ticker](https://github.com/haobtc/API_Docs/wiki/Ticker-%E4%BB%B7%E6%A0%BC%E4%BF%A1%E6%81%AF)
 
 深度 [depth](https://github.com/haobtc/API_Docs/wiki/Depth-%E6%B7%B1%E5%BA%A6%E8%8E%B7%E5%8F%96)
