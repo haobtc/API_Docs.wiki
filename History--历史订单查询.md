@@ -6,7 +6,7 @@
 request：
 post http://haobtc.com/api/exchange/v1/history_info
 
-respones:
+response:
 [
   {
     "status": "CLOSE",
