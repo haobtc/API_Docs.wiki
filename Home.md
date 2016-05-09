@@ -22,7 +22,7 @@ HaoBTC提供了简单的而又强大的API，帮助用户快速高效的将交�
 
 深度 [depth](https://github.com/haobtc/API_Docs/wiki/Depth-%E6%B7%B1%E5%BA%A6%E8%8E%B7%E5%8F%96)
 
-k线数据 [kline](https://github.com/haobtc/API_Docs/wiki/Depth-%E6%B7%B1%E5%BA%A6%E8%8E%B7%E5%8F%96)
+k线数据 [kline](https://github.com/haobtc/API_Docs/wiki/Kline-%E6%95%B0%E6%8D%AE)
 
 ### 示例代码###
 [python](https://github.com/haobtc/API_Docs/blob/master/sample.py)
