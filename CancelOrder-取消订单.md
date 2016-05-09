@@ -3,7 +3,7 @@
 
 ##示例：##
 request：
-post http://www.haobtc.com/api/exchange/v1/cancel_order
+post http://www.haobtc.com/exchange/api/v1/cancel_order
 
 respones:
 {'order_id': 12345}
