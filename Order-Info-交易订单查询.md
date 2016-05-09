@@ -4,7 +4,7 @@
 ##示例：##
 ```
 request：
-POST http://haobtc.com/api/exchange/v1/order_info
+POST http://haobtc.com/exchange/api/v1/order_info
 
 respones:
 {
