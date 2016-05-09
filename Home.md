@@ -24,7 +24,7 @@ HaoBTC提供了简单的而又强大的API，帮助用户快速高效的将交�
 
 k线数据 [kline](https://github.com/haobtc/API_Docs/wiki/Kline-%E6%95%B0%E6%8D%AE)
 
-交易数据 [trades]()
+交易数据 [trades](https://github.com/haobtc/API_Docs/wiki/Trades-%E6%9C%80%E8%BF%91%E4%BA%A4%E6%98%93%E4%BF%A1%E6%81%AF)
 
 ### 示例代码###
 [python](https://github.com/haobtc/API_Docs/blob/master/sample.py)
