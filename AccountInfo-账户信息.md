@@ -15,7 +15,7 @@ response:
              'exchange_frozen_cny': 0,
              'exchange_frozen_btc': 0,
              'open_order': 0
-           }`
+}
 
 ```
 ##返回值说明##
