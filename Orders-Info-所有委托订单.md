@@ -1,5 +1,5 @@
 ##描述：##
-获取所有订单信息
+获取所有open状态的订单信息
 
 ##示例：##
 ```
@@ -20,7 +20,7 @@ responses:
 }
 ```
 ##返回值说明##
-status: 'PENDING', 'SUBMIT', 'OPEN', 'CLOSE', 'CANCELED'
+status: 'OPEN' 
 
 amount: 委托数量
 
