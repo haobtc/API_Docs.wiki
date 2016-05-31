@@ -3,6 +3,8 @@
 HaoBTC提供了简单的而又强大的API，帮助用户快速高效的将交易功能整合到自己应用当中。 
 统一入口地址：**https://haobtc.com/exchange/api/v1**
 
+请求说明 ：POST请求 Content-Type 为 application/x-www-form-urlencoded 
+
 ###交易API ###
 
 安全认证 [auth](https://github.com/haobtc/API_Docs/wiki/%E5%AE%89%E5%85%A8%E8%AE%A4%E8%AF%81)
