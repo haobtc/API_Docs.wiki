@@ -26,3 +26,9 @@ wallet_btc 钱包比特币数量
 exchange_frozen_cny 交易所中被占用的人民币数量
 exchange_frozen_btc 交易所中被占用的比特币数量
 open_order 交易委托数目
+
+##curl实例##
+
+```
+curl -H "Content-Type:application/x-www-form-urlencoded" -vX POST -d 'api_key=a8qwea7-f3fa-166c-b79f-a3eca2b79qw8e&sign=XUA358ED69245E4J67879DF67366A42B' https://haobtc.com/exchange/api/v1/account_info
+```
