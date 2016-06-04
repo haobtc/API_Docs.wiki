@@ -14,7 +14,7 @@ order_id: 订单id
 ##请求参数##
 api_key: 用户申请的apiKey
 
-type: 买卖类型： 限价单（buy/sell） 市价单（buy_market/sell_market）
+type: 买卖类型： 限价单（buy/sell） 市价单（buy_market/sell_market）, maker only委托（buy_maker_only/sell_maker_only）
 
 amount: 交易数量
 
