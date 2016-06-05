@@ -18,7 +18,7 @@ responses:
 }
 ```
 ##返回值说明##
-status: 'OPEN' 
+status: 'OPEN':订单部分成交或未成交 'CANCELED':订单取消 'CLOSED':订单关闭
 
 amount: 委托数量
 
