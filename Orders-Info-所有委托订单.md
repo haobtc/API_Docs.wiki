@@ -30,8 +30,6 @@ order_id: 订单id
 
 price: 委托价格
 
-deal_size: 成交数量
-
 type: 'BUY', 'SELL'
 
 ##请求参数##
