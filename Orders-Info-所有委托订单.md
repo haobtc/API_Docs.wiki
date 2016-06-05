@@ -14,9 +14,7 @@ responses:
   "avg_price": 0,
   "order_id": 57182,
   "price": 3000,
-  "deal_size": 0,
   "type": "LIMIT",
-  "side": "BUY"
 }
 ```
 ##返回值说明##
@@ -34,9 +32,7 @@ price: 委托价格
 
 deal_size: 成交数量
 
-type: 'LIMIT', 'MARKET'
-
-side: 'BUY', 'SELL'
+type: 'BUY', 'SELL'
 
 ##请求参数##
 api_key: 用户申请的apiKey
