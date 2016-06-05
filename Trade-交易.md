@@ -9,7 +9,7 @@ respones:
 {'order_id': 12345}
 
 ##返回值说明##
-order_id: 订单id
+order_id: 订单id ，返回 -1表示下单失败
 
 ##请求参数##
 api_key: 用户申请的apiKey
