@@ -20,11 +20,17 @@ response:
 ```
 ##返回值说明##
 exchange_cny 交易所人民币数量
+
 exchange_btc 交易所比特币数量
+
 wallet_cny 钱包人民币数量
+
 wallet_btc 钱包比特币数量
+
 exchange_frozen_cny 交易所中被占用的人民币数量
+
 exchange_frozen_btc 交易所中被占用的比特币数量
+
 open_order 交易委托数目
 
 ##curl实例##
