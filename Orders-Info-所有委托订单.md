@@ -8,7 +8,7 @@ post http://www.haobtc.com/exchange/api/v1/orders_info
 
 responses:
 {
-  "status": "CANCELED",
+  "status": "Part deal",
   "amount": 0.1,
   "create_date": "2016-03-21T10:06:06.904Z",
   "avg_price": 0,
@@ -18,7 +18,7 @@ responses:
 }
 ```
 ##返回值说明##
-status: 有 OPEN , CANCELED , CLOSED 三种状态. < 'OPEN':订单部分成交或未成交， 'CANCELED':订单取消， 'CLOSED':订单关闭  >
+status: 有"Part deal" , "All deal" ,"No deal" 三种状态. < "No deal":订单未成交， "Part deal":部分成交，  "All deal":全部成交  >
 
 amount: 委托数量
 
