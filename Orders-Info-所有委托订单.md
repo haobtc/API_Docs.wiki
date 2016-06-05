@@ -12,6 +12,7 @@ responses:
   "amount": 0.1,
   "create_date": "2016-03-21T10:06:06.904Z",
   "avg_price": 0,
+  "remainsize":0,
   "order_id": 57182,
   "price": 3000,
   "type": "LIMIT",
@@ -21,6 +22,8 @@ responses:
 status: 有"Part deal" , "All deal" ,"No deal" 三种状态. < "No deal":订单未成交， "Part deal":部分成交，  "All deal":全部成交  >
 
 amount: 委托数量
+
+remainsize: 未成交数量
 
 create_date: 委托时间
 
