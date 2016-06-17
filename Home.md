@@ -5,6 +5,8 @@ HaoBTC提供了简单的而又强大的API，帮助用户快速高效的将交�
 
 请求说明 ：POST请求 Content-Type 为 application/x-www-form-urlencoded 
 
+API 讨论 QQ群 ： 418647769
+
 ###交易API ###
 
 安全认证 [auth](https://github.com/haobtc/API_Docs/wiki/%E5%AE%89%E5%85%A8%E8%AE%A4%E8%AF%81)
