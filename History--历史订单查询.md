@@ -53,4 +53,6 @@ api_key: 用户申请的apiKey
 
 size: 历史交易条数
 
+order_id: 交易的order id （只返回一条记录，size长度为1）
+
 sign:请求参数的签名
